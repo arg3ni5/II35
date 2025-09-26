@@ -28,15 +28,26 @@ public class Lab2 {
             //            System.out.println(Arrays.toString(numeros));
 
             //1. Preguntar tamaño del arreglo
-            String size = JOptionPane.showInputDialog("Ingrese el tamaño del arreglo");
+            int size = Integer.parseInt(JOptionPane.showInputDialog("Ingrese el tamaño del arreglo"));
+
+            /*
+            * Se valida que no el tamaño no se mayor que 10, 
+            * Para que no ser tan tedioso.
+            */
+            
+            while (size > 10) {
+                JOptionPane.showMessageDialog(null, "El valor debe ser menor que 10");
+                size = Integer.parseInt(JOptionPane.showInputDialog("Ingrese el tamaño del arreglo"));
+            }
 
             //2. Inicializar el arreglo con el tamaño
-            numeros = new int[Integer.parseInt(size)];
-            
-            //3. LLenar el arreglo
+            numeros = new int[size];
+
+            //3. Llenar el arreglo
             for (int i = 0; i < numeros.length; i++) {
-                int numero = numeros[i];
-                
+                String valor = JOptionPane.showInputDialog("Ingrese el valor del index " + i);
+                int intValor = Integer.parseInt(valor);
+                numeros[i] = intValor;
             }
 
             JOptionPane.showMessageDialog(null, Arrays.toString(numeros));
@@ -47,7 +58,6 @@ public class Lab2 {
         } catch (ArithmeticException e) {
             JOptionPane.showMessageDialog(null,
                     "Division entre 0", "Error", JOptionPane.ERROR_MESSAGE);
-
         } catch (Exception e) {
             System.err.println("Error: " + e);
             JOptionPane.showMessageDialog(null,
