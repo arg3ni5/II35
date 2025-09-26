@@ -30,6 +30,8 @@ public class Lab2 {
             //1. Preguntar tamaño del arreglo
             String size = JOptionPane.showInputDialog("Ingrese el tamaño del arreglo");
 
+            //2. Inicializar el arreglo con el tamaño
+            numeros = new int[Integer.parseInt(size)];
 
 
             JOptionPane.showMessageDialog(null, Arrays.toString(numeros));
