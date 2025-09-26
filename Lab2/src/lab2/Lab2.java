@@ -44,7 +44,8 @@ public class Lab2 {
             numeros = new int[size];
 
             //3. Llenar el arreglo
-            for (int i = 0; i < numeros.length; i++) {
+            for (int i = 0; i < numeros.length; i++) {                
+                //Tarea: validar que el valor no se mayor de 50, si es mayor que 50 lo ponga en -1                
                 String valor = JOptionPane.showInputDialog("Ingrese el valor del index " + i);
                 int intValor = Integer.parseInt(valor);
                 numeros[i] = intValor;
