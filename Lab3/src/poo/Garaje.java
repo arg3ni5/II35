@@ -27,8 +27,7 @@ public class Garaje {
         }else{
             System.err.printf("Garage Lleno!!, capacidad maxima de %d\n",
                     this.capacidad);
-        }
-        
+        }        
     }
     //listarCarros()
     public void listarCarros(){
